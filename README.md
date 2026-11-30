@@ -1,8 +1,8 @@
 # Defend Your Weirdest Food Combo in One Line
 
-[![make.fun](https://make.fun/badge/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![make.fun](https://make.fun/badge/hunter/Djebrix)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![make.fun](https://make.fun/badge/repo/Djebrix/weird-food-combo)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![make.fun](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Djebrix/weird-food-combo/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Djebrix/weird-food-combo/reward.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 
 Entry for the make.fun bounty [Defend Your Weirdest Food Combo in One Line](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870).
 
